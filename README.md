@@ -43,6 +43,9 @@ Deep Q-Network (DQN) agent trained in PyTorch to play `FlappyBird-v0` (`flappy-b
 - **Best Training Reward:** `274.60` at episode 6,856 (`epsilon = 0.01`)
 - **Test Performance (`epsilon = 0`):** Cleared **201+ pipes** in a single run using `runs/flappybirdv0.pt`
 
+<p align="center">
+  <img src="assets/gameplay.gif" alt="Flappy Bird DQN Gameplay" width="280"/>
+</p>
 ## Usage
 
 **Train:**
